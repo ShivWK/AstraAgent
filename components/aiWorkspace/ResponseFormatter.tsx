@@ -34,12 +34,13 @@ const ResponseFormatter = ({ chat }: { chat: string }) => {
 
         li: ({ children }) => <li className="mb-1">{children}</li>,
 
-        // Tables
         table: ({ children }) => (
-          <div className="my-5 w-full overflow-x-auto rounded-lg border border-gray-700 dark:border-gray-500">
-            <table className="w-full border-collapse text-left text-sm">
-              {children}
-            </table>
+          <div className="my-5 overflow-hidden rounded-md border border-gray-700 dark:border-gray-500">
+            <div className="custom-scrollbar w-full overflow-x-auto">
+              <table className="w-full border-collapse text-left text-sm">
+                {children}
+              </table>
+            </div>
           </div>
         ),
 
