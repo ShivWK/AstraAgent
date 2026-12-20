@@ -9,7 +9,7 @@ const ResponseFormatter = ({ chat }: { chat: string }) => {
       rehypePlugins={[rehypeHighlight]}
       components={{
         hr: () => (
-          <hr className="my-5 border-t border-gray-800/90 dark:border-gray-400/90" />
+          <hr className="my-5 border-t border-gray-300 dark:border-gray-700" />
         ),
 
         h1: ({ children }) => (
@@ -33,6 +33,43 @@ const ResponseFormatter = ({ chat }: { chat: string }) => {
         ),
 
         li: ({ children }) => <li className="mb-1">{children}</li>,
+
+        // Tables
+        table: ({ children }) => (
+          <div className="my-5 w-full overflow-x-auto rounded-lg border border-gray-700 dark:border-gray-500">
+            <table className="w-full border-collapse text-left text-sm">
+              {children}
+            </table>
+          </div>
+        ),
+
+        thead: ({ children }) => (
+          <thead className="bg-blue-400 dark:bg-gray-800">{children}</thead>
+        ),
+
+        tbody: ({ children }) => (
+          <tbody className="divide-y divide-gray-700 dark:divide-gray-500">
+            {children}
+          </tbody>
+        ),
+
+        tr: ({ children }) => (
+          <tr className="border-b border-gray-700 last:border-b-0 dark:border-gray-500">
+            {children}
+          </tr>
+        ),
+
+        th: ({ children }) => (
+          <th className="border-r border-gray-700 px-4 py-3 text-left font-semibold whitespace-nowrap last:border-r-0 dark:border-gray-500">
+            {children}
+          </th>
+        ),
+
+        td: ({ children }) => (
+          <td className="wrap-break-words border-r border-gray-700 px-4 py-3 align-top whitespace-normal last:border-r-0 dark:border-gray-500">
+            {children}
+          </td>
+        ),
       }}
     >
       {chat}
