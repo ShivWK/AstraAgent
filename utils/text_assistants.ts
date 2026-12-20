@@ -319,7 +319,7 @@ export const modelOptions: Record<string, ModelOption> = {
   logic: {
     id: 'logic',
     label: '🧩 LOGIC EXPERT',
-    name: 'Z.ai: GLM 4.5 Air',
+    name: 'Z.ai: GLM 5.3',
     color: 'to-purple-500/60',
     description: 'Best for coding, problem-solving, and technical tasks.',
   },
