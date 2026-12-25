@@ -80,8 +80,6 @@ export async function POST(req: NextRequest) {
     const { domain, name, style, level } = parsed.data;
     let { purpose } = parsed.data;
 
-    console.log('Received data:', { domain, name, style, level, purpose });
-
     await connectDB();
     const template = await AgentsTemplateModel.findOne({
       id: domain,
