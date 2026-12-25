@@ -8,7 +8,6 @@ export const useConversations = () => {
     queryKey: queryKeys.conversations,
     queryFn: conversationApi.getConversations,
     select: (data) => {
-      console.log('data got', data);
       return groupByAgent(data.conversations);
     },
   });
