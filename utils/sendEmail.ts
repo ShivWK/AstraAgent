@@ -10,7 +10,7 @@ const sendEmail = async ({ to, subject, template }: emailArgument) => {
   const resend = new Resend(process.env.RESEND_API_KEY);
 
   await resend.emails.send({
-    from: 'Astra Agent <auth@astraagent.shivendra.site>',
+    from: 'Astra Agent <auth@astraagent.shivendradwivedi.com>',
     to,
     subject,
     html: template,
