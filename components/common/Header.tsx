@@ -41,8 +41,6 @@ const Header = () => {
     dispatch(setSlideSidebar(true));
   };
 
-  console.log('status', status);
-
   return (
     <>
       <div className="bg-header fixed z-50 w-full">
