@@ -26,6 +26,11 @@ const agentsSchema = new mongoose.Schema({
     required: true,
   },
 
+  voice: {
+    type: String,
+    required: true,
+  },
+
   key: {
     type: String,
     required: true,

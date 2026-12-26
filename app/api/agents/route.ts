@@ -97,6 +97,7 @@ export async function POST(req: NextRequest) {
     const agent = await UserAgentsModel.create({
       name,
       icon: template.icon,
+      voice: template.voice,
       key: domain,
       description: template.description,
       subHeading: template.subHeading,

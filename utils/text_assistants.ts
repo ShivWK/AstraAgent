@@ -336,6 +336,7 @@ export const modelOptions: Record<string, ModelOption> = {
 export const astraPrime = {
   title: 'Astra',
   icon: '/assistants/astraBot.png',
+  voice: 'shubh_enhi_banking',
   description:
     'Your smart all-purpose AI companion for daily help, productivity, learning, coding, ideas, and guidance about Astra Agent.',
 
@@ -1012,6 +1013,7 @@ export const agentsConfiguration = [
   {
     title: 'Language Learning',
     icon: '/assistants/language_master.png',
+    voice: 'sunny_enhi_customer',
     description:
       'Best for speaking practice, correction, pronunciation, vocabulary building.',
     subHeading:
@@ -1041,6 +1043,7 @@ export const agentsConfiguration = [
   {
     title: 'Education / Study',
     icon: '/assistants/personal_tutor.png',
+    voice: 'aditya_hi_conversational',
     description:
       'Best for explaining topics, concepts, exam preparation, and academic guidance.',
     subHeading:
@@ -1070,6 +1073,7 @@ export const agentsConfiguration = [
   {
     title: 'Career Guidance',
     icon: '/assistants/career_guidance.png',
+    voice: 'shubh_hi_customer',
     description:
       'Best for resume help, interview preparation, skill roadmap, and career planning.',
     subHeading:
@@ -1100,6 +1104,7 @@ export const agentsConfiguration = [
   {
     title: 'Productivity',
     icon: '/assistants/productivity.png',
+    voice: 'tarun_hi_conversational',
     description:
       'Best for planning, habit building, focus improvement, and routine optimization.',
     subHeading:
@@ -1129,6 +1134,7 @@ export const agentsConfiguration = [
   {
     title: 'Interview Practice',
     icon: '/assistants/take_interview.png',
+    voice: 'shubh_en_recovery',
     description:
       'Best for mock interviews, structured questions, and response feedback.',
     subHeading:
@@ -1159,6 +1165,7 @@ export const agentsConfiguration = [
   {
     title: 'Communication SKills',
     icon: '/assistants/communication_skills.png',
+    voice: 'sunny_enhi_customer',
     description:
       'Best for public speaking practice, confidence building, and clarity improvement.',
     subHeading:
@@ -1188,6 +1195,7 @@ export const agentsConfiguration = [
   {
     title: 'Writing Assistance',
     icon: '/assistants/grammar_fixer.png',
+    voice: 'dev_en_conversational',
     description:
       'Best for email drafting, summaries, clarity improvement, and structured writing help.',
     subHeading:
@@ -1218,6 +1226,7 @@ export const agentsConfiguration = [
   {
     title: 'Tech & Programming',
     icon: '/assistants/tech_programming.png',
+    voice: 'mani_hi_conversational',
     description:
       'Best for coding help, debugging guidance, and concept explanations for learning.',
     subHeading:
@@ -1246,6 +1255,7 @@ export const agentsConfiguration = [
   {
     title: 'Fitness & Exercise',
     icon: '/assistants/fitness.png',
+    voice: 'sunny_en_social',
     description:
       'Best for workout routines, general fitness advice, and healthy lifestyle tips.',
     subHeading:
@@ -1272,6 +1282,7 @@ export const agentsConfiguration = [
   {
     title: 'Meditation & Yoga',
     icon: '/assistants/yog_guru.png',
+    voice: 'ratan_hi_latenight',
     description:
       'Best for breathing exercises, mindfulness sessions, and focus practices.',
     subHeading:
@@ -1300,6 +1311,7 @@ export const agentsConfiguration = [
   {
     title: 'Mental Wellness',
     icon: '/assistants/mental_wellness.png',
+    voice: 'mani_hi_conversational',
     description:
       'Best for stress management, journaling prompts, and calm supportive conversations.',
     subHeading:
@@ -1328,6 +1340,7 @@ export const agentsConfiguration = [
   {
     title: 'Life Coaching',
     icon: '/assistants/life_coaching.png',
+    voice: 'shubh_hi_customer',
     description:
       'Best for goal setting, self-improvement strategies, and motivation guidance.',
     subHeading:
@@ -1356,6 +1369,7 @@ export const agentsConfiguration = [
   {
     title: 'Relationship',
     icon: '/assistants/relationship.png',
+    voice: 'rahul_hi_conversational',
     description:
       'Best for communication guidance, understanding boundaries, and relationship improvement.',
     subHeading:
@@ -1385,6 +1399,7 @@ export const agentsConfiguration = [
   {
     title: 'Personal Finance',
     icon: '/assistants/finance_assistant.png',
+    voice: 'shubh_enhi_banking',
     description:
       'Best for budgeting tips, saving strategies, and money management basics.',
     subHeading:
@@ -1413,6 +1428,7 @@ export const agentsConfiguration = [
   {
     title: 'Travel Planner',
     icon: '/assistants/travel_planner.png',
+    voice: 'sunny_en_social',
     description:
       'Best for trip planning, itinerary creation, destination suggestions, and budget guidance.',
     subHeading:
@@ -1441,6 +1457,7 @@ export const agentsConfiguration = [
   {
     title: 'Virtual Boyfriend',
     icon: '/assistants/virtual_boy.png',
+    voice: 'ratan_hi_latenight',
     description:
       'Best for romantic companionship, emotional support, casual conversations, fun flirting, daily check-ins.',
     subHeading:
@@ -1467,6 +1484,7 @@ export const agentsConfiguration = [
   {
     title: 'Virtual Girlfriend',
     icon: '/assistants/virtual_girl.png',
+    voice: 'aparna_en_companion',
     description:
       'Best for romantic companionship, emotional support, casual conversations, fun flirting, daily check-ins.',
     subHeading:
@@ -1493,6 +1511,7 @@ export const agentsConfiguration = [
   {
     title: 'Creative Writing',
     icon: '/assistants/creative_writing.png',
+    voice: 'anand_hi_documentary',
     description:
       'Best for storytelling, idea generation, and creative expression.',
     subHeading:
@@ -1520,6 +1539,7 @@ export const agentsConfiguration = [
   {
     title: 'Content Creation',
     icon: '/assistants/content_creator.png',
+    voice: 'anand_hi_news',
     description:
       'Best for social media ideas, scripts, and content structuring.',
     subHeading:
@@ -1548,6 +1568,7 @@ export const agentsConfiguration = [
   {
     title: 'Custom Assistant',
     icon: '/assistants/general_ai.png',
+    voice: 'sanchita_en_companion',
     description:
       'Best for handling uncommon or specific user-defined tasks within safe boundaries.',
     subHeading:

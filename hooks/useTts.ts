@@ -23,6 +23,8 @@ const useTts = (speaker = 'shubh') => {
   };
 
   const play = async (id: string, text: string) => {
+    console.log('Text for TTS', text);
+
     if (loadingId) return;
     if (activeId === id && audioRef.current) {
       if (audioRef.current.paused) {

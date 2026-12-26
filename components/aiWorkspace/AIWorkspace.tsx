@@ -77,7 +77,7 @@ const AiWorkspace = () => {
     isPaused,
     loadingId,
     activeId,
-  } = useTts();
+  } = useTts(currentAgent?.voice || 'shubh');
 
   useEffect(() => {
     const ele = containerRef.current;

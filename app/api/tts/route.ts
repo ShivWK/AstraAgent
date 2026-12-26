@@ -23,7 +23,8 @@ export async function POST(req: NextRequest) {
 
   try {
     await connectDB();
-    const user = await UserModel.findById(session?.user.id);
+
+    const user = await UserModel.findById(session.user.id);
 
     if (!user) {
       return NextResponse.json(
@@ -32,20 +33,24 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const { text, speaker } = await req.json();
+    const { text, speaker, languageCode = 'en-IN' } = await req.json();
 
-    if (!text) {
-      return NextResponse.json({ error: 'No text provided' }, { status: 400 });
+    if (!text || typeof text !== 'string') {
+      return NextResponse.json(
+        { error: 'No valid text provided' },
+        { status: 400 },
+      );
     }
 
     const response = await client.textToSpeech.convert({
       text,
-      model: 'bulbul:v3',
+      model: 'bulbul:v4-flash',
       speaker,
-      target_language_code: 'en-IN',
+      language_code: languageCode,
+      enable_preprocessing: true,
     });
 
-    let tokenUsed: number = 0;
+    let tokenUsed = 0;
 
     if (response?.audios?.[0]) {
       tokenUsed = Math.ceil(text.length / 4);

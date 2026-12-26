@@ -4,6 +4,7 @@ const agentsSchema = new mongoose.Schema({
   id: String,
   title: String,
   icon: String,
+  voice: String,
   description: String,
   subHeading: String,
   model: String,

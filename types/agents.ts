@@ -5,6 +5,7 @@ export type Agent = {
   subHeading: string;
   title: string;
   icon: string;
+  voice: string;
 
   instruction: string;
   userInstruction: string;
