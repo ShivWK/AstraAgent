@@ -4,6 +4,7 @@ import { getServerSession } from 'next-auth';
 import { authOptions } from '../auth/[...nextauth]/options';
 import { UserModel } from '@/model/userModel';
 import { connectDB } from '@/lib/db/connectDb';
+import { markdownToSpeech } from '@/utils/markdownToSpeech';
 
 export const runtime = 'nodejs';
 
@@ -42,8 +43,10 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    const speechText = markdownToSpeech(text);
+
     const response = await client.textToSpeech.convert({
-      text,
+      text: speechText,
       model: 'bulbul:v4-flash',
       speaker,
       language_code: languageCode,
