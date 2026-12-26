@@ -9,7 +9,7 @@ const ResponseFormatter = ({ chat }: { chat: string }) => {
       rehypePlugins={[rehypeHighlight]}
       components={{
         hr: () => (
-          <hr className="my-5 border-t border-gray-300 dark:border-gray-700" />
+          <hr className="my-5 border-t border-gray-800 dark:border-gray-400" />
         ),
 
         h1: ({ children }) => (

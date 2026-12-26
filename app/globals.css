@@ -82,19 +82,17 @@
 
   .pretty-scrollbar {
     &::-webkit-scrollbar {
-      @apply w-[0.2rem] md:w-[0.4rem];
-      border-radius: 5px;
+      @apply h-[0.4rem] w-[0.2rem] md:h-[0.6rem] md:w-[0.4rem];
     }
 
     &::-webkit-scrollbar-track {
-      border-radius: 5px;
+      @apply rounded-[5px];
       background-color: rgba(116, 114, 114, 0.911);
     }
 
     &::-webkit-scrollbar-thumb {
-      width: 2rem;
-      border-radius: 5px;
-      background-color: var(--color-primary-dark-bg);
+      @apply rounded-[5px];
+      background-color: var(--table-header-color);
     }
   }
 }
@@ -314,6 +312,7 @@ html:not(.dark) {
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+  --table-header-color: oklch(70.7% 0.165 254.624);
 }
 
 @theme inline {
@@ -563,6 +562,7 @@ html:not(.dark) {
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
+  --table-header-color: oklch(27.8% 0.033 256.848);
 }
 
 @layer base {
