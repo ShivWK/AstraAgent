@@ -68,7 +68,6 @@ export const authOptions: NextAuthOptions = {
             totalTokens: user.totalTokens ?? undefined,
           };
 
-          console.log('Authorization successful for:', email, userToReturn);
           return userToReturn;
         } catch (err) {
           console.error('Authorization error:', err);
