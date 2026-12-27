@@ -1,5 +1,6 @@
 import Attribution from './Attribution';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const SubFooter = () => {
   return (
@@ -38,6 +39,22 @@ const SubFooter = () => {
           Astra Agent is an AI platform for custom assistants, real-time chat,
           voice features, and smart productivity workflows.
         </p>
+
+        <div className="mt-5 flex flex-row flex-wrap items-center justify-start gap-5 text-sm md:flex-col md:items-start md:gap-2">
+          <Link
+            href="/privacy-policy"
+            className="hover:text-foreground transition-colors"
+          >
+            Privacy Policy
+          </Link>
+
+          <Link
+            href="/terms-of-service"
+            className="hover:text-foreground transition-colors"
+          >
+            Terms of Service
+          </Link>
+        </div>
       </div>
     </div>
   );
