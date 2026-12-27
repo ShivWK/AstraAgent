@@ -16,6 +16,7 @@ import useAppSelector from '@/hooks/useAppSelector';
 import { useSession } from 'next-auth/react';
 import ThemeToggleBtn from '../theme/ThemeToggleBtn';
 import { useUserQuery } from '@/hooks/queries/user/useUserQuery';
+import BackButton from './BackButton';
 
 const Header = () => {
   const errorMessage = useAppSelector(selectLoginError);
@@ -72,6 +73,7 @@ const Header = () => {
             </p>
           </div>
           <div className="flex items-center gap-4 md:gap-5">
+            <BackButton />
             <ThemeToggleBtn />
             {status === 'loading' ||
             (isPending && status === 'authenticated') ? (
