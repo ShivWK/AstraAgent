@@ -43,14 +43,14 @@ const SubFooter = () => {
         <div className="mt-5 flex flex-row flex-wrap items-center justify-start gap-5 text-sm md:flex-col md:items-start md:gap-2">
           <Link
             href="/privacy-policy"
-            className="hover:text-foreground transition-colors"
+            className="transition-colors hover:text-blue-400"
           >
             Privacy Policy
           </Link>
 
           <Link
             href="/terms-of-service"
-            className="hover:text-foreground transition-colors"
+            className="transition-colors hover:text-blue-400"
           >
             Terms of Service
           </Link>
